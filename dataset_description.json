@@ -1,0 +1,28 @@
+{
+  "Name": "Hyperbrain features of team mental models within a juggling paradigm: a proof of concept",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Filho Edson",
+    "Bertollo Maurizio",
+    "Tamburro Gabriella",
+    "Schinaia Lorenzo",
+    "Jonas Chatel-Goldman",
+    "Di Fronso Selenia",
+    "Robazza Claudio",
+    "Comani Silvia"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.61256",
+      "URL": "https://zenodo.org/records/61256"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7717/peerj.2457",
+    "https://zenodo.org/records/61256"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

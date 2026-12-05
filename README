@@ -1,0 +1,39 @@
+# Hyperbrain features of team mental models within a juggling paradigm: a proof of concept
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Hyperbrain features of team mental models within a juggling paradigm: a proof of concept. This deposit contains 2 participant(s); 2 EEG recording(s); task(s): juggler. Source record: https://zenodo.org/records/61256.
+To capture the neural schemas underlying the notion of shared and complementary mental models, we examined the functional connectivity patterns and hyperbrain features of a juggling dyad involved in cooperative motor tasks of increasing difficulty. Jugglers' cortical activity was measured using two synchronized 32-channel EEG systems during dyadic juggling performed with 3, 4, 5 and 6 balls. Individual and hyperbrain functional connections were quantified through coherence maps calculated across all electrode pairs in the theta and alpha bands (4-8 Hz and 8-12 Hz). Graph metrics were used to typify the topology and efficiency of the functional networks. The datasets uploaded are the two dataset of both jugglers used for this study.
+
+This BIDS dataset contains 2 recordings (2 EEGLAB) from 2 subject labels, 3.7 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Filho Edson, Bertollo Maurizio, Tamburro Gabriella, Schinaia Lorenzo, Jonas Chatel-Goldman, Di Fronso Selenia, Robazza Claudio, Comani Silvia. "Hyperbrain features of team mental models within a juggling paradigm: a proof of concept". https://zenodo.org/records/61256. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+
+## Source
+Upstream record: Hyperbrain features of team mental models within a juggling paradigm: a proof of concept, https://doi.org/10.5281/zenodo.61256 (CC0-1.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.7717/peerj.2457
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 2 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+
+- The source recordings were EEGLAB `.set` files (2 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 5.9e-08) and the 0 event markers inside the recorded samples were preserved.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 2 .fdt file(s); 2 .set file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 256.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+
+## At a glance
+
+- 2 participant(s); 2 EEG recording(s); task(s): juggler; device (sidecar): Brain Products; sampling 256.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
