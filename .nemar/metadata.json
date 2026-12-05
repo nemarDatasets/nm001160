@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Filho Edson": {},
+    "Bertollo Maurizio": {},
+    "Tamburro Gabriella": {},
+    "Schinaia Lorenzo": {},
+    "Jonas Chatel-Goldman": {},
+    "Di Fronso Selenia": {},
+    "Robazza Claudio": {},
+    "Comani Silvia": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.61256",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7717/peerj.2457",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001160",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001160",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Hyperbrain features of team mental models within a juggling paradigm: a proof of concept",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "378 MB (5 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Dual-EEG dataset from two jugglers performing cooperative dyadic juggling with 3, 4, 5 and 6 balls, recorded with two synchronized 32-channel EEG systems. It was collected to examine functional connectivity and hyperbrain network features underlying shared and complementary team mental models. The BIDS conversion provides one EEG recording per juggler.",
+  "methods_description": "Cortical activity was recorded with two synchronized 32-channel EEG systems during dyadic juggling at increasing difficulty. Individual and hyperbrain functional connections were quantified using coherence maps across all electrode pairs in the theta (4-8 Hz) and alpha (8-12 Hz) bands, and graph metrics were used to characterize network topology and efficiency.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "juggling"
+    },
+    {
+      "term": "team mental models"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "coherence"
+    },
+    {
+      "term": "graph theory"
+    }
+  ],
+  "source_hash": "f1d500955648958838b6d981ecc0be97a534cbedba0c00d750bd49675ffa6ce9"
+}
