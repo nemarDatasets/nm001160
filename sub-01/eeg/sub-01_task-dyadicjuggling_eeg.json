@@ -1,0 +1,26 @@
+{
+  "TaskName": "dyadicjuggling",
+  "Manufacturer": "ANT Neuro",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 256.0,
+  "SoftwareFilters": {
+    "ANT Neuro ASA offline preprocessing (Filho et al. 2016)": {
+      "HighPassCutoffHz": 0.5,
+      "LowPassCutoffHz": 100.0,
+      "NotchHz": 50.0
+    }
+  },
+  "RecordingDuration": 7620.8046875,
+  "RecordingType": "continuous",
+  "EEGReference": "Common average",
+  "EEGGround": "AFz",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 29,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Individual and cooperative dyadic 3-, 4-, 5-, and 6-ball juggling hyperscanning paradigm (Filho et al., 2016).",
+  "ManufacturersModelName": "eegosports with 32-channel waveguard cap"
+}

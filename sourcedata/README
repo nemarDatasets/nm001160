@@ -1,0 +1,6 @@
+# Upstream source manifest (`10.5281/zenodo.61256`)
+
+Source deposit: Edson Filho et al., "Hyperbrain Features Of Team Mental Models Within A Juggling Paradigm: A Proof Of Concept", Zenodo, https://doi.org/10.5281/zenodo.61256 (`CC0-1.0`).
+
+- Converted: all `4` upstream files (`juggler_01_raw.set/.fdt` and `juggler_02_raw.set/.fdt`) into `sub-01` and `sub-02` IEEE float32 BrainVision under `task-dyadicjuggling`.
+- Omitted: none (`4/4` upstream files converted).
