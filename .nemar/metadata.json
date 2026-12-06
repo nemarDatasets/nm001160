@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Hyperbrain features of team mental models within a juggling paradigm: a proof of concept",
+  "description": "Synchronized dual-EEG hyperscanning recordings from an expert juggling dyad performing individual and cooperative 3-, 4-, 5-, and 6-ball juggling. The dataset is a BIDS derivative of an upstream Zenodo release. It retains 29 scalp channels downsampled to 256 Hz and converted to BrainVision format. It supports investigation of inter-brain (hyperbrain) features of team mental models.",
+  "methods_description": "EEG was acquired simultaneously at 1024 Hz from two 32-electrode ANT Neuro waveguard caps (AFz ground, common average reference, impedance <10 kΩ). Upstream preprocessing in ASA removed channels M1, M2, and Oz, downsampled the data to 256 Hz, and applied a 50 Hz notch filter and a 0.5-100 Hz bandpass filter. The EEGLAB files were then converted to BrainVision format.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Filho Edson": {},
     "Bertollo Maurizio": {},
@@ -9,8 +14,67 @@
     "Jonas Chatel-Goldman": {},
     "Di Fronso Selenia": {},
     "Robazza Claudio": {},
-    "Comani Silvia": {}
+    "Comani Silvia": {},
+    "Edson Filho": {},
+    "Maurizio Bertollo": {
+      "orcid": "0000-0002-0972-9178",
+      "affiliations": [
+        {
+          "name": "BIND???Behavioral Imaging and Neural Dynamics Center, University ???G. d???Annunzio??? of Chieti???Pescara, Chieti, Italy"
+        },
+        {
+          "name": "Department of Medicine and Aging Sciences, University ???G. d???Annunzio??? of Chieti-Pescara, Chieti, Italy"
+        }
+      ]
+    },
+    "Gabriella Tamburro": {},
+    "Lorenzo Schinaia": {},
+    "Selenia Di Fronso": {},
+    "Claudio Robazza": {},
+    "Silvia Comani": {
+      "orcid": "0000-0001-8100-457X",
+      "affiliations": [
+        {
+          "name": "BIND???Behavioral Imaging and Neural Dynamics Center, University ???G. d???Annunzio??? of Chieti???Pescara, Chieti, Italy"
+        },
+        {
+          "name": "Department of Neurology, Casa di Cura Privata Villa Serena, Citt?? Sant???Angelo, Italy"
+        },
+        {
+          "name": "Department of Neuroscience, Imaging and Clinical Sciences, University ???G. d???Annunzio??? Chieti-Pescara, Chieti, Italy"
+        }
+      ]
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "dual-EEG"
+    },
+    {
+      "term": "juggling"
+    },
+    {
+      "term": "team mental models"
+    },
+    {
+      "term": "motor coordination"
+    },
+    {
+      "term": "inter-brain synchrony"
+    },
+    {
+      "term": "expert performance"
+    },
+    {
+      "term": "cooperative juggling"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.61256",
@@ -33,49 +97,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Hyperbrain features of team mental models within a juggling paradigm: a proof of concept",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "378 MB (5 files)"
+    "378 MB (8 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "Dual-EEG dataset from two jugglers performing cooperative dyadic juggling with 3, 4, 5 and 6 balls, recorded with two synchronized 32-channel EEG systems. It was collected to examine functional connectivity and hyperbrain network features underlying shared and complementary team mental models. The BIDS conversion provides one EEG recording per juggler.",
-  "methods_description": "Cortical activity was recorded with two synchronized 32-channel EEG systems during dyadic juggling at increasing difficulty. Individual and hyperbrain functional connections were quantified using coherence maps across all electrode pairs in the theta (4-8 Hz) and alpha (8-12 Hz) bands, and graph metrics were used to characterize network topology and efficiency.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "juggling"
-    },
-    {
-      "term": "team mental models"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "coherence"
-    },
-    {
-      "term": "graph theory"
-    }
-  ],
-  "source_hash": "f1d500955648958838b6d981ecc0be97a534cbedba0c00d750bd49675ffa6ce9"
+  "source_hash": "f9c41f0a0d88ba17d4dbb17790e7c310aab8125420e92170e8c5a47121421042"
 }
