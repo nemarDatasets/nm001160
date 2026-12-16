@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Hyperbrain features of team mental models within a juggling paradigm: a proof of concept",
-  "description": "Synchronized dual-EEG hyperscanning recordings from an expert right-handed juggling dyad performing individual and cooperative 3-, 4-, 5-, and 6-ball juggling. The data support analysis of hyperbrain features of team mental models. This BIDS derivative is a conversion of the original Zenodo release to BrainVision format, with 29 retained channels at 256 Hz and about 3.7 hours of total recording.",
-  "methods_description": "EEG was recorded simultaneously at 1024 Hz from two 32-electrode ANT Neuro waveguard caps (AFz ground, common average reference, impedance below 10 kOhm). Upstream preprocessing in ASA removed channels M1, M2 and Oz, downsampled the data to 256 Hz, and applied a 50 Hz notch and a 0.5-100 Hz bandpass filter. The EEGLAB files were then converted to BrainVision format.",
+  "description": "Synchronized dual-EEG hyperscanning recordings from an expert right-handed juggling dyad performing individual and cooperative 3-, 4-, 5-, and 6-ball juggling. The data support investigation of hyperbrain features of shared team mental models. This derivative release converts the upstream EEGLAB files to BrainVision format and totals about 3.7 hours of recording.",
+  "methods_description": "EEG was acquired simultaneously at 1024 Hz from two 32-electrode ANT Neuro waveguard caps (AFz ground, common average reference, impedance <10 kΩ). Upstream preprocessing removed channels M1, M2, and Oz, downsampled the data to 256 Hz, and applied a 50 Hz notch filter and a 0.5-100 Hz bandpass filter. The files were then converted to BrainVision format.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -63,7 +63,14 @@
       "term": "team mental models"
     },
     {
-      "term": "motor coordination"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Cooperative Behavior",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003177"
     }
   ],
   "related_identifiers": [
@@ -106,5 +113,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7e268af5495e602517db3424075a0de2ceb52e0300b6bb1207f301122ddc1cd9"
+  "source_hash": "55db734fd8a98e8ac03bd9153304f47abcd80c8a62aa6e487466adefe9bdeff2"
 }
