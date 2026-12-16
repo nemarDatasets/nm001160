@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.2 2026-12-06
   - Relabel subject-prefix token task-juggler to protocol label task-dyadicjuggling, set DatasetType 'derivative' with ANT Neuro ASA GeneratedBy (256 Hz decimation, 50 Hz notch, 0.5-100 Hz bandpass, AFz ground, common average reference), add sourcedata/README, verbatim Chieti-Pescara EthicsApprovals (ref. n. 10-21/05/2015), and 4-file derivatives/neuralreport QC.
 
