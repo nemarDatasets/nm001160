@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Hyperbrain features of team mental models within a juggling paradigm: a proof of concept",
-  "description": "Synchronized dual-EEG hyperscanning recordings from an expert right-handed juggling dyad performing individual and cooperative 3-, 4-, 5-, and 6-ball juggling. The data support investigation of hyperbrain features of shared team mental models. This derivative release converts the upstream EEGLAB files to BrainVision format and totals about 3.7 hours of recording.",
-  "methods_description": "EEG was acquired simultaneously at 1024 Hz from two 32-electrode ANT Neuro waveguard caps (AFz ground, common average reference, impedance <10 kΩ). Upstream preprocessing removed channels M1, M2, and Oz, downsampled the data to 256 Hz, and applied a 50 Hz notch filter and a 0.5-100 Hz bandpass filter. The files were then converted to BrainVision format.",
+  "description": "Synchronized dual-EEG hyperscanning recordings from an expert right-handed juggling dyad performing individual and cooperative 3-, 4-, 5-, and 6-ball juggling. The data are a BIDS derivative of an upstream Zenodo release, converted to BrainVision format with 29 retained channels at 256 Hz. The dataset supports investigation of inter-brain (hyperbrain) features of team mental models during joint motor performance.",
+  "methods_description": "EEG was acquired simultaneously at 1024 Hz from two 32-electrode ANT Neuro waveguard caps (AFz ground, common average reference, impedance <10 kOhm). Channels M1, M2, and Oz were removed, data were downsampled to 256 Hz, and a 50 Hz notch and 0.5-100 Hz bandpass filter were applied in ASA software. Files were then converted from EEGLAB format to BrainVision format.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -63,14 +63,13 @@
       "term": "team mental models"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "motor coordination"
     },
     {
-      "term": "Cooperative Behavior",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003177"
+      "term": "inter-brain synchrony"
+    },
+    {
+      "term": "hyperbrain"
     }
   ],
   "related_identifiers": [
@@ -113,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "55db734fd8a98e8ac03bd9153304f47abcd80c8a62aa6e487466adefe9bdeff2"
+  "source_hash": "bb6f36178818c42c5b94ab10ebd25d1bcfe66d120879483ef0bde34afe1bbd59"
 }
